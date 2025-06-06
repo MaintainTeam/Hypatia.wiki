@@ -5,6 +5,6 @@ Signature databases are serialized Guava BloomFilter object format. Hypatia uses
 | --- | --- | --- | --- | --- |
 | [`https://maintainteam.codeberg.page/HypatiaDatabases/`](https://codeberg.org/MaintainTeam/HypatiaDatabases/)  | `5298C0C0C3E73288` | MaintainTeam | [Codeberg CI](https://codeberg.org/MaintainTeam/HypatiaDatabases/) | _default database_ `*`|
 | [`https://maintainteam.github.io/HypatiaDatabases/`](https://codeberg.org/MaintainTeam/HypatiaDatabases/)  | `5298C0C0C3E73288` | MaintainTeam | [GitHub CI](https://github.com/MaintainTeam/HypatiaDatabases/) | `*` |
-<!-- | [`https://lav.axpos.org/db`](https://lav.axpos.org/db) | `14C17E7F99EABF3F` | [@steadfasterX](https://github.com/steadfasterX) | [Ansible](https://github.com/sfX-android/automation_scripts/blob/ansible/roles/lovelacedb/tasks/main.yml) | part of [LoveLaceAV](https://codeberg.org/AXP-OS/packages_apps_LoveLaceAV/) -->
+| [`https://lav.axpos.org/db`](https://lav.axpos.org/db) | `14C17E7F99EABF3F` | [@steadfasterX](https://github.com/steadfasterX) | [Ansible](https://github.com/sfX-android/automation_scripts/blob/ansible/roles/lovelacedb/tasks/main.yml) | part of [LoveLaceAV](https://codeberg.org/AXP-OS/packages_apps_LoveLaceAV/)
 
 `*` <sub> Database updates occurs in per 2 day about midnight in both provider to `unsigned` branch. Then signing process made by self-hosted CI and providers generates a static web-server</sub>
